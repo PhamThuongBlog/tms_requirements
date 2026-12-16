@@ -1,0 +1,11 @@
+bug:
+  - '\[Bug\]'
+  - 'Steps to reproduce'
+
+feature:
+  - '\[Feature\]'
+  - 'User Story'
+
+use-case:
+  - 'UC-'
+  - 'Acceptance Criteria'
